@@ -1,0 +1,8 @@
+name: slow-ci
+on:
+  pull_request:
+jobs:
+  slow-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "checking ${GITHUB_SHA}"; sleep 240
