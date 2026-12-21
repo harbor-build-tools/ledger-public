@@ -1,3 +1,5 @@
+extends: desk-rules-k7
+
 conflict_resolvers:
   - auto: true
 
