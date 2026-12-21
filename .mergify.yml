@@ -8,3 +8,4 @@ queue_rules:
     queue_conditions:
       - check-success=slow-ci
     merge_method: merge
+# desk notes 3
