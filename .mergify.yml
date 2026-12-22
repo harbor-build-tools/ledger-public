@@ -4,10 +4,3 @@ conflict_resolvers:
 queue_rules:
   - name: default
     merge_method: merge
-
-pull_request_rules:
-  - name: tidy merged branches
-    conditions:
-      - merged
-    actions:
-      delete_head_branch: {}
